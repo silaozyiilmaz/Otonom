@@ -1,0 +1,6 @@
+{
+  "name": "Dikdortgen Tarla",
+  "area_polygon": [[0, 0], [120, 0], [120, 60], [0, 60]],
+  "no_fly_zones": [],
+  "parameters": {"swath_width": 10.0, "drone_speed": 5.0, "turn_cost_sec": 3.0, "scan_angle_deg": 0.0}
+}

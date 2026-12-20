@@ -1,0 +1,6 @@
+{
+  "name": "Dar ve Uzun Koridor",
+  "area_polygon": [[0, 0], [160, 0], [160, 30], [0, 30]],
+  "no_fly_zones": [[[70, 8], [90, 8], [90, 22], [70, 22]]],
+  "parameters": {"swath_width": 8.0, "drone_speed": 5.0, "turn_cost_sec": 3.0, "scan_angle_deg": 0.0}
+}
