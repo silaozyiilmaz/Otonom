@@ -1,0 +1,23 @@
+{
+  "name": "Ic Bosluklu Tarim Arazisi",
+  "area_polygon": [
+    [0, 0],
+    [100, 0],
+    [100, 80],
+    [0, 80]
+  ],
+  "no_fly_zones": [
+    [
+      [35, 25],
+      [65, 25],
+      [65, 55],
+      [35, 55]
+    ]
+  ],
+  "parameters": {
+    "swath_width": 10.0,
+    "drone_speed": 5.0,
+    "turn_cost_sec": 3.0,
+    "scan_angle_deg": 0.0
+  }
+}

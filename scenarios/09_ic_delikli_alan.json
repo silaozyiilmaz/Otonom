@@ -1,0 +1,7 @@
+{
+  "name": "Gollu Arazi (Alan Delikli)",
+  "area_polygon": [[0, 0], [120, 0], [120, 90], [0, 90]],
+  "area_holes": [[[20, 20], [50, 20], [50, 70], [20, 70]], [[75, 40], [100, 30], [105, 60], [80, 70]]],
+  "no_fly_zones": [],
+  "parameters": {"swath_width": 8.0, "drone_speed": 5.0, "turn_cost_sec": 3.0, "scan_angle_deg": 0.0}
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Buyuk Tarla Batarya Kisitli",
+  "area_polygon": [[0, 0], [400, 0], [420, 250], [0, 260]],
+  "no_fly_zones": [[[180, 100], [240, 100], [240, 150], [180, 150]]],
+  "parameters": {"swath_width": 15.0, "drone_speed": 8.0, "turn_cost_sec": 3.0, "scan_angle_deg": 0.0, "safety_margin": 5.0, "battery_sec": 900}
+}

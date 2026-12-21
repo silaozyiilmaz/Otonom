@@ -1,0 +1,11 @@
+scenario,repeats,mean_ms,std_ms
+01_ic_bosluklu,5,7.17,0.63
+02_dikdortgen,5,1.03,0.04
+03_L_bicimi,5,1.57,0.04
+04_dar_uzun,5,4.73,0.18
+05_duzensiz_poligon,5,8.3,0.17
+06_bolen_yasak_bolge,5,2.54,0.07
+07_U_icbukey,5,2.09,0.03
+08_coklu_yasak_bolge,5,32.74,0.9
+09_ic_delikli_alan,5,36.75,0.32
+10_batarya_kisitli,5,8.03,0.08

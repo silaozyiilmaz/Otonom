@@ -1,0 +1,11 @@
+scenario,angle_deg,naive_distance_m,cells_distance_m,naive_time_s,cells_time_s,naive_transit_m,cells_transit_m,naive_safe,cells_safe,time_gain_pct
+01_ic_bosluklu,0.0,926.0,835.4,275.2,236.1,262.0,171.4,True,True,14.2
+02_dikdortgen,0.0,770.0,770.0,184.0,184.0,50.0,50.0,True,True,0.0
+03_L_bicimi,0.0,730.0,730.0,200.0,200.0,90.0,90.0,True,True,0.0
+04_dar_uzun,0.0,683.3,628.7,178.7,155.7,91.3,36.7,True,True,12.8
+05_duzensiz_poligon,5.0,1041.1,1002.7,292.2,269.5,222.4,184.0,True,True,7.8
+06_bolen_yasak_bolge,0.0,967.0,967.0,265.4,265.4,120.0,120.0,True,True,0.0
+07_U_icbukey,90.0,940.4,940.4,248.1,248.1,220.4,220.4,True,True,0.0
+08_coklu_yasak_bolge,0.0,1787.9,1648.9,405.5,357.3,402.2,263.2,True,True,11.9
+09_ic_delikli_alan,90.0,1556.0,1325.5,467.2,394.1,458.4,227.9,True,True,15.6
+10_batarya_kisitli,0.0,7742.7,7391.5,1114.8,1049.9,740.7,389.5,True,True,5.8

@@ -1,0 +1,6 @@
+{
+  "name": "Alani Bolen Yasak Bolge",
+  "area_polygon": [[0, 0], [140, 0], [140, 70], [0, 70]],
+  "no_fly_zones": [[[60, -10], [75, -10], [75, 80], [60, 80]]],
+  "parameters": {"swath_width": 10.0, "drone_speed": 5.0, "turn_cost_sec": 3.0, "scan_angle_deg": 0.0, "safety_margin": 2.0}
+}
